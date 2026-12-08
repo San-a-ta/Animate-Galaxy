@@ -1,6 +1,8 @@
 
 # 🌌 Animated Galaxy Visualizer
 
+![Animated Galaxy](galaxy-preview.png)
+
 An interactive animated spiral galaxy created using Python and Turtle Graphics.
 
 ## ✨ Features
